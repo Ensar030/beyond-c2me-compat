@@ -55,4 +55,4 @@ The tests check three cases:
 
 ## License
 
-[MIT](LICENSE)
+GNU Lesser General Public License v3.0 only (LGPL-3.0-only). See [LICENSE](LICENSE) and [LICENSE-GPL](LICENSE-GPL). The LGPL builds on the GPL, so both texts are included.
